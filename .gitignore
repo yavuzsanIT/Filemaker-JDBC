@@ -1,0 +1,6 @@
+target/
+.idea/
+.vscode/
+lib/*.jar
+*.log
+*.properties
